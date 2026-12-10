@@ -3,7 +3,9 @@ public class Main {
 
     public static int calculateTotal(int price, int quantity) {
         int total = price * quantity;
-        if (total >= 10000) {
+        if (total >= 20000) {
+            total = (int)total * 0.8;
+        }else if (total >= 10000) {
             total = (int)total * 0.9;
         }
             
