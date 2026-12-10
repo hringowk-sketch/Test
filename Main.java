@@ -1,0 +1,13 @@
+
+public class Main {
+
+    public static int calculateTotal(int price, int quantity) {
+        int total = price * quantity;
+        return total;
+    }
+
+    public static void main(String[] args) {
+        int result = calculateTotal(1000, 3);
+        System.out.println("合計金額: " + result + "円");
+    }
+}
