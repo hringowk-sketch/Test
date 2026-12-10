@@ -7,7 +7,11 @@ public class Main {
             total = (int)total * 0.8;
         }else if (total >= 10000) {
             total = (int)total * 0.9;
+        } else if (total >= 10000) {
+        total = (int)(total * 0.9);
         }
+
+        System.out.println("計算処理を開始します");
             
         return total;
     }
