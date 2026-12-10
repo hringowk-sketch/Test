@@ -3,6 +3,10 @@ public class Main {
 
     public static int calculateTotal(int price, int quantity) {
         int total = price * quantity;
+        if (total >= 10000) {
+            total = (int)total * 0.9;
+        }
+            
         return total;
     }
 
