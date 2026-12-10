@@ -6,6 +6,8 @@ public class Main {
         if (total >= 10000) {
             total = (int)total * 0.9;
         }
+
+        System.out.println("計算処理を開始します");
             
         return total;
     }
